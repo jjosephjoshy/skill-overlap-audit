@@ -1,0 +1,11 @@
+{
+  "name": "skill-overlap-audit",
+  "owner": { "name": "Drooiz" },
+  "plugins": [
+    {
+      "name": "skill-overlap-audit",
+      "source": "./plugins/skill-overlap-audit",
+      "description": "Audit installed skills and plugins for overlaps, always-fire skills, weak descriptions and irrelevant plugins, then get a prune plan."
+    }
+  ]
+}

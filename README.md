@@ -33,12 +33,12 @@ It only recommends. It never disables or edits anything.
 
 **Claude Code / any agent using skills.sh:**
 ```
-npx skills add OWNER/skill-overlap-audit
+npx skills add jjosephjoshy/skill-overlap-audit
 ```
 
 **As a plugin marketplace (Claude Code):**
 ```
-/plugin marketplace add OWNER/skill-overlap-audit
+/plugin marketplace add jjosephjoshy/skill-overlap-audit
 /plugin install skill-overlap-audit@skill-overlap-audit
 ```
 In the Claude app: Plugins › Add › Add marketplace, and paste this repo's URL.
