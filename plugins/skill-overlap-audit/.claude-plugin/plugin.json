@@ -1,0 +1,8 @@
+{
+  "name": "skill-overlap-audit",
+  "version": "1.1.0",
+  "description": "Audit installed skills and plugins for overlaps, always-fire skills, weak descriptions and irrelevant plugins, then get a prune plan.",
+  "author": { "name": "Drooiz" },
+  "license": "MIT",
+  "keywords": ["skills", "plugins", "audit", "dedupe", "cleanup"]
+}
