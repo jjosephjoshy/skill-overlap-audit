@@ -1,17 +1,27 @@
 {
   "name": "skill-overlap-audit",
+  "displayName": "Skill Overlap Audit",
   "version": "1.1.0",
-  "description": "Audit installed skills and plugins for overlaps, always-fire skills, weak descriptions and irrelevant plugins, then get a prune plan.",
+  "description": "Audit your installed Claude skills and plugins: get a health score (0-100), find overlapping and always-fire skills, weak descriptions and token cost, plus a step-by-step cleanup plan.",
   "author": {
-    "name": "Drooiz"
+    "name": "Drooiz",
+    "url": "https://github.com/jjosephjoshy"
   },
+  "homepage": "https://github.com/jjosephjoshy/skill-overlap-audit",
+  "repository": "https://github.com/jjosephjoshy/skill-overlap-audit",
+  "documentationUrl": "https://github.com/jjosephjoshy/skill-overlap-audit#how-to-use",
+  "supportUrl": "https://github.com/jjosephjoshy/skill-overlap-audit/issues",
+  "privacyPolicyUrl": "https://github.com/jjosephjoshy/skill-overlap-audit/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "skills",
     "plugins",
     "audit",
+    "cleanup",
     "dedupe",
-    "cleanup"
+    "token-usage",
+    "productivity",
+    "claude-code"
   ],
   "icon": ".claude-plugin/icon.png"
 }

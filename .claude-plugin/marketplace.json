@@ -1,11 +1,13 @@
 {
   "name": "skill-overlap-audit",
-  "owner": { "name": "Drooiz" },
+  "owner": {
+    "name": "Drooiz"
+  },
   "plugins": [
     {
       "name": "skill-overlap-audit",
       "source": "./plugins/skill-overlap-audit",
-      "description": "Audit installed skills and plugins for overlaps, always-fire skills, weak descriptions and irrelevant plugins, then get a prune plan."
+      "description": "Audit your installed Claude skills and plugins: get a health score (0-100), find overlapping and always-fire skills, weak descriptions and token cost, plus a step-by-step cleanup plan."
     }
   ]
 }
