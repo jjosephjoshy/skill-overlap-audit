@@ -1,7 +1,7 @@
 {
   "name": "skill-overlap-audit",
   "displayName": "Skill Overlap Audit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Audit your installed Claude skills and plugins: get a health score (0-100), find overlapping and always-fire skills, weak descriptions and token cost, plus a step-by-step cleanup plan.",
   "author": {
     "name": "Drooiz",

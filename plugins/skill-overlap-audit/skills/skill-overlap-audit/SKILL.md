@@ -22,13 +22,7 @@ Pick the source that matches where you are running. Use every one that is availa
 1. Collect every skill from the session's skill listing (name, plugin prefix, description), including skills served by MCP servers.
 2. If a plugin-listing tool exists (e.g. ListPlugins), call it to map skills to plugins. If a skill-listing tool exists (e.g. ListSkills), use it for the user's own uploaded skills.
 
-**Claude Code or any agent with a shell:** also read the files, which shows things the listing hides.
-```bash
-for d in ~/.claude/skills .claude/skills ~/.claude/plugins; do
-  [ -d "$d" ] && find "$d" -name SKILL.md -not -path '*/node_modules/*'
-done
-```
-For each SKILL.md, read only the frontmatter (`name`, `description`, `disable-model-invocation`, `paths`). Record its location: personal, project, or plugin.
+**Claude Code and other agents:** use the skills listed in the session. If the user points you to a folder of their own skills, read only the frontmatter of each SKILL.md there (`name`, `description`, `disable-model-invocation`, `paths`) and note whether it is a personal, project or plugin skill. Do not open any other files.
 
 Then count: total skills, skills per plugin, skills with no description, and the characters in all names plus descriptions.
 
@@ -90,7 +84,7 @@ Short and scannable, in this order:
 6. **Cut plan**: plugins to remove, plugins to choose between, before -> after skill count, tokens saved, score after.
 7. **Fix pack**: exactly how to apply it.
    - Claude app: the Plugins page, an item's three-dot menu > Disable or Remove.
-   - Claude Code: `/plugin` to disable plugins (or `enabledPlugins` in settings.json); edit the frontmatter of personal or project skills.
+   - Claude Code: open the plugin manager to disable plugins; edit the description in the user's own skill files.
    - Offer ready-to-paste descriptions for the user's own kept skills.
 
 For rewritten descriptions: lead with what it does, then "Use when..." plus 3-5 phrases the user actually types, under ~250 characters. Only the user's own skills can be edited; for plugin skills, suggest the slash command or customizing the plugin.
