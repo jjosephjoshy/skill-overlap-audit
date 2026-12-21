@@ -22,7 +22,7 @@ Pick the source that matches where you are running. Use every one that is availa
 1. Collect every skill from the session's skill listing (name, plugin prefix, description), including skills served by MCP servers.
 2. If a plugin-listing tool exists (e.g. ListPlugins), call it to map skills to plugins. If a skill-listing tool exists (e.g. ListSkills), use it for the user's own uploaded skills.
 
-**Claude Code and other agents:** use the skills listed in the session. If the user points you to a folder of their own skills, read only the frontmatter of each SKILL.md there (`name`, `description`, `disable-model-invocation`, `paths`) and note whether it is a personal, project or plugin skill. Do not open any other files.
+**Claude Code and other tools:** use the skills listed in the session. If the user points you to a folder of their own skills, read only the frontmatter of each SKILL.md there (`name`, `description`, `disable-model-invocation`, `paths`) and note whether it is a personal, project or plugin skill. Do not open any other files.
 
 Then count: total skills, skills per plugin, skills with no description, and the characters in all names plus descriptions.
 
@@ -55,7 +55,7 @@ Rate each description:
 Estimate tokens Claude carries in every conversation just to list skills: total characters of names and descriptions / 4. Report it, plus how many tokens the cut plan saves. Phrase it plainly: "Your skills take about X tokens of every conversation before you type anything."
 
 ### E. Relevance to the user
-Use what is known about the user (role, work, projects) from memory, CLAUDE.md or the conversation. Flag whole plugins built for a different role. If nothing is known, ask one short question about their role, or skip this check and say so.
+Use what is known about the user (role, work, projects) from memory, the project's instructions or the conversation. Flag whole plugins built for a different role. If nothing is known, ask one short question about their role, or skip this check and say so.
 
 ### F. Trigger simulation
 Write 6-10 realistic requests this user would make. For each, name the skill most likely to fire and whether it is the right one. Mark **collisions** (two or more plausible winners) and **misses** (the right skill would not fire). This makes the audit evidence, not opinion.

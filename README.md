@@ -4,12 +4,10 @@ A Claude skill that audits every skill and plugin you have installed and tells y
 
 Get a **skill health score (0-100)**, see how many tokens your skills cost in every conversation, and a cut plan that shows the score after cleanup. Example output:
 
-```
-Skill health: 42/100 (Overloaded) -> 86 after cleanup
-231 skills · 17 overlap clusters · 98 with no description
-Context cost: ~9,800 tokens per conversation (saves ~6,700)
-Biggest problem: 2 "always-fire" skills crowding out the rest
-```
+> **Skill health: 42/100 (Overloaded) → 86 after cleanup**
+> 231 skills · 17 overlap clusters · 98 with no description
+> Context cost: about 9,800 tokens per conversation (saves about 6,700)
+> Biggest problem: 2 "always-fire" skills crowding out the rest
 
 ## What it checks
 
@@ -29,19 +27,9 @@ It only recommends. It never disables or edits anything.
 
 ## Install
 
-**Claude app (claude.ai / desktop):** download `skill-overlap-audit.zip` from Releases, then Plugins › Add › Upload plugin.
+**Claude app (claude.ai / desktop):** find **Skill Overlap Audit** in the plugin directory and add it. Or go to Plugins › Add › Add marketplace › Add from a repository, and enter this repository's address.
 
-**Claude Code / any agent using skills.sh:**
-```
-npx skills add jjosephjoshy/skill-overlap-audit
-```
-
-**As a plugin marketplace (Claude Code):**
-```
-/plugin marketplace add jjosephjoshy/skill-overlap-audit
-/plugin install skill-overlap-audit@skill-overlap-audit
-```
-In the Claude app: Plugins › Add › Add marketplace, and paste this repo's URL.
+**Claude Code:** add this repository as a plugin marketplace from the plugin manager, then install **skill-overlap-audit** from it.
 
 ## How to use
 
@@ -71,7 +59,7 @@ You get, in order:
 ### 4. Apply the fixes yourself
 The skill never changes anything on its own.
 - **Claude app:** Plugins page › the plugin's ⋯ menu › Disable (keeps it) or Remove.
-- **Claude Code:** `/plugin` to disable plugins; edit `description:` in your own `SKILL.md` files.
+- **Claude Code:** open the plugin manager to disable plugins; edit the description in your own skill files.
 - **Better descriptions:** say "rewrite the descriptions for the skills I'm keeping" and paste the results into your skills.
 
 ### 5. Re-audit

@@ -2,7 +2,7 @@
 
 _Last updated: December 18, 2026_
 
-Skill Overlap Audit is a single instruction file (a Claude skill). It contains no code, scripts, hooks, servers or tracking.
+Skill Overlap Audit is a single instruction file (a Claude skill). It contains no code, scripts, servers or tracking.
 
 **What it reads:** only what Claude can already see in your session: the names and descriptions of your installed skills and plugins, and, in Claude Code, the frontmatter of `SKILL.md` files in your local skill folders.
 
